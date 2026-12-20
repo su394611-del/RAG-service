@@ -1,11 +1,11 @@
 (() => {
   'use strict';
-  for (const button of document.querySelectorAll('[data-copy-target]')) {
+function flashLabel(btn,text){if(!btn.dataset.label){btn.dataset.label=btn.textContent;btn.dataset.aria=btn.getAttribute('aria-label')||'';}clearTimeout(Number(btn.dataset.timer));btn.textContent=text;btn.setAttribute('aria-label',text);btn.dataset.timer=String(setTimeout(()=>{btn.textContent=btn.dataset.label;if(btn.dataset.aria)btn.setAttribute('aria-label',btn.dataset.aria);else btn.removeAttribute('aria-label');},1800));}
+for (const button of document.querySelectorAll('[data-copy-target]')) {
     button.addEventListener('click', async () => {
       const target = document.getElementById(button.dataset.copyTarget);
       if (!target) return;
       const text = target.textContent;
-      const original = button.textContent;
       try {
         if (navigator.clipboard && window.isSecureContext) {
           await navigator.clipboard.writeText(text);
@@ -16,9 +16,8 @@
           if (!document.execCommand('copy')) throw new Error('Copy unavailable');
           area.remove();
         }
-        button.textContent = 'Copied ✓';
-      } catch (error) { button.textContent = 'Select & copy'; }
-      window.setTimeout(() => { button.textContent = original; }, 1800);
+        flashLabel(button, 'Copied ✓');
+      } catch (error) { flashLabel(button, 'Select & copy'); }
     });
   }
   const mobileMenu = document.querySelector('.mobilemenu');
