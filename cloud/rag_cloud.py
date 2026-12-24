@@ -271,7 +271,7 @@ class HashingEmbedder:
 
 class BGEEmbedder:
     """BAAI/bge-small-en-v1.5 via sentence-transformers (public model, no token)."""
-    min_score = 0.45
+    min_score = 0.54  # chosen with tune_cutoff.py; measurements in cutoff.json
 
     def __init__(self, device: Optional[str] = None) -> None:
         with warnings.catch_warnings():

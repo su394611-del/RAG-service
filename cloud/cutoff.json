@@ -1,0 +1,1106 @@
+{
+ "questions": 503,
+ "embedder": "BAAI/bge-small-en-v1.5 on cpu",
+ "chosen": 0.54,
+ "tuning_half": [
+  {
+   "cutoff": 0.4,
+   "correct_kept": 1.0,
+   "n_correct": 147,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0936,
+   "n_off": 502,
+   "other_tenant_question_answered": "20/20",
+   "uncovered_question_answered": "18/18"
+  },
+  {
+   "cutoff": 0.41,
+   "correct_kept": 1.0,
+   "n_correct": 147,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0797,
+   "n_off": 502,
+   "other_tenant_question_answered": "18/20",
+   "uncovered_question_answered": "18/18"
+  },
+  {
+   "cutoff": 0.42,
+   "correct_kept": 1.0,
+   "n_correct": 147,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0478,
+   "n_off": 502,
+   "other_tenant_question_answered": "17/20",
+   "uncovered_question_answered": "18/18"
+  },
+  {
+   "cutoff": 0.43,
+   "correct_kept": 1.0,
+   "n_correct": 147,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0299,
+   "n_off": 502,
+   "other_tenant_question_answered": "17/20",
+   "uncovered_question_answered": "18/18"
+  },
+  {
+   "cutoff": 0.44,
+   "correct_kept": 1.0,
+   "n_correct": 147,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0139,
+   "n_off": 502,
+   "other_tenant_question_answered": "13/20",
+   "uncovered_question_answered": "18/18"
+  },
+  {
+   "cutoff": 0.45,
+   "correct_kept": 1.0,
+   "n_correct": 147,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.012,
+   "n_off": 502,
+   "other_tenant_question_answered": "11/20",
+   "uncovered_question_answered": "18/18"
+  },
+  {
+   "cutoff": 0.46,
+   "correct_kept": 1.0,
+   "n_correct": 147,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.01,
+   "n_off": 502,
+   "other_tenant_question_answered": "7/20",
+   "uncovered_question_answered": "18/18"
+  },
+  {
+   "cutoff": 0.47,
+   "correct_kept": 1.0,
+   "n_correct": 147,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.004,
+   "n_off": 502,
+   "other_tenant_question_answered": "7/20",
+   "uncovered_question_answered": "18/18"
+  },
+  {
+   "cutoff": 0.48,
+   "correct_kept": 1.0,
+   "n_correct": 147,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "5/20",
+   "uncovered_question_answered": "17/18"
+  },
+  {
+   "cutoff": 0.49,
+   "correct_kept": 1.0,
+   "n_correct": 147,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "2/20",
+   "uncovered_question_answered": "17/18"
+  },
+  {
+   "cutoff": 0.5,
+   "correct_kept": 1.0,
+   "n_correct": 147,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "1/20",
+   "uncovered_question_answered": "16/18"
+  },
+  {
+   "cutoff": 0.51,
+   "correct_kept": 1.0,
+   "n_correct": 147,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "1/20",
+   "uncovered_question_answered": "14/18"
+  },
+  {
+   "cutoff": 0.52,
+   "correct_kept": 1.0,
+   "n_correct": 147,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "1/20",
+   "uncovered_question_answered": "14/18"
+  },
+  {
+   "cutoff": 0.53,
+   "correct_kept": 1.0,
+   "n_correct": 147,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "13/18"
+  },
+  {
+   "cutoff": 0.54,
+   "correct_kept": 1.0,
+   "n_correct": 147,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "12/18"
+  },
+  {
+   "cutoff": 0.55,
+   "correct_kept": 1.0,
+   "n_correct": 147,
+   "tenant_kept": "19/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "9/18"
+  },
+  {
+   "cutoff": 0.56,
+   "correct_kept": 0.9932,
+   "n_correct": 147,
+   "tenant_kept": "19/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "6/18"
+  },
+  {
+   "cutoff": 0.57,
+   "correct_kept": 0.9932,
+   "n_correct": 147,
+   "tenant_kept": "19/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "4/18"
+  },
+  {
+   "cutoff": 0.58,
+   "correct_kept": 0.9932,
+   "n_correct": 147,
+   "tenant_kept": "18/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "3/18"
+  },
+  {
+   "cutoff": 0.59,
+   "correct_kept": 0.9864,
+   "n_correct": 147,
+   "tenant_kept": "17/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "3/18"
+  },
+  {
+   "cutoff": 0.6,
+   "correct_kept": 0.9796,
+   "n_correct": 147,
+   "tenant_kept": "17/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "2/18"
+  },
+  {
+   "cutoff": 0.61,
+   "correct_kept": 0.9796,
+   "n_correct": 147,
+   "tenant_kept": "17/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.62,
+   "correct_kept": 0.966,
+   "n_correct": 147,
+   "tenant_kept": "17/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.63,
+   "correct_kept": 0.966,
+   "n_correct": 147,
+   "tenant_kept": "17/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.64,
+   "correct_kept": 0.9524,
+   "n_correct": 147,
+   "tenant_kept": "17/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.65,
+   "correct_kept": 0.9456,
+   "n_correct": 147,
+   "tenant_kept": "17/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.66,
+   "correct_kept": 0.9456,
+   "n_correct": 147,
+   "tenant_kept": "17/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.67,
+   "correct_kept": 0.9456,
+   "n_correct": 147,
+   "tenant_kept": "15/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.68,
+   "correct_kept": 0.898,
+   "n_correct": 147,
+   "tenant_kept": "12/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.69,
+   "correct_kept": 0.8571,
+   "n_correct": 147,
+   "tenant_kept": "10/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.7,
+   "correct_kept": 0.8299,
+   "n_correct": 147,
+   "tenant_kept": "9/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.71,
+   "correct_kept": 0.7823,
+   "n_correct": 147,
+   "tenant_kept": "7/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.72,
+   "correct_kept": 0.7279,
+   "n_correct": 147,
+   "tenant_kept": "5/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.73,
+   "correct_kept": 0.6871,
+   "n_correct": 147,
+   "tenant_kept": "5/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.74,
+   "correct_kept": 0.6599,
+   "n_correct": 147,
+   "tenant_kept": "5/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.75,
+   "correct_kept": 0.5782,
+   "n_correct": 147,
+   "tenant_kept": "4/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.76,
+   "correct_kept": 0.551,
+   "n_correct": 147,
+   "tenant_kept": "3/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.77,
+   "correct_kept": 0.5034,
+   "n_correct": 147,
+   "tenant_kept": "3/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.78,
+   "correct_kept": 0.449,
+   "n_correct": 147,
+   "tenant_kept": "3/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.79,
+   "correct_kept": 0.3741,
+   "n_correct": 147,
+   "tenant_kept": "2/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.8,
+   "correct_kept": 0.2857,
+   "n_correct": 147,
+   "tenant_kept": "0/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 502,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  }
+ ],
+ "test_half": [
+  {
+   "cutoff": 0.4,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.1528,
+   "n_off": 504,
+   "other_tenant_question_answered": "20/20",
+   "uncovered_question_answered": "18/18"
+  },
+  {
+   "cutoff": 0.41,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.1131,
+   "n_off": 504,
+   "other_tenant_question_answered": "18/20",
+   "uncovered_question_answered": "18/18"
+  },
+  {
+   "cutoff": 0.42,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0714,
+   "n_off": 504,
+   "other_tenant_question_answered": "17/20",
+   "uncovered_question_answered": "18/18"
+  },
+  {
+   "cutoff": 0.43,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0536,
+   "n_off": 504,
+   "other_tenant_question_answered": "17/20",
+   "uncovered_question_answered": "18/18"
+  },
+  {
+   "cutoff": 0.44,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0397,
+   "n_off": 504,
+   "other_tenant_question_answered": "13/20",
+   "uncovered_question_answered": "18/18"
+  },
+  {
+   "cutoff": 0.45,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0298,
+   "n_off": 504,
+   "other_tenant_question_answered": "11/20",
+   "uncovered_question_answered": "18/18"
+  },
+  {
+   "cutoff": 0.46,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0198,
+   "n_off": 504,
+   "other_tenant_question_answered": "7/20",
+   "uncovered_question_answered": "18/18"
+  },
+  {
+   "cutoff": 0.47,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0079,
+   "n_off": 504,
+   "other_tenant_question_answered": "7/20",
+   "uncovered_question_answered": "18/18"
+  },
+  {
+   "cutoff": 0.48,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.006,
+   "n_off": 504,
+   "other_tenant_question_answered": "5/20",
+   "uncovered_question_answered": "17/18"
+  },
+  {
+   "cutoff": 0.49,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.004,
+   "n_off": 504,
+   "other_tenant_question_answered": "2/20",
+   "uncovered_question_answered": "17/18"
+  },
+  {
+   "cutoff": 0.5,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "1/20",
+   "uncovered_question_answered": "16/18"
+  },
+  {
+   "cutoff": 0.51,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "1/20",
+   "uncovered_question_answered": "14/18"
+  },
+  {
+   "cutoff": 0.52,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "1/20",
+   "uncovered_question_answered": "14/18"
+  },
+  {
+   "cutoff": 0.53,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "13/18"
+  },
+  {
+   "cutoff": 0.54,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "20/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "12/18"
+  },
+  {
+   "cutoff": 0.55,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "19/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "9/18"
+  },
+  {
+   "cutoff": 0.56,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "19/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "6/18"
+  },
+  {
+   "cutoff": 0.57,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "19/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "4/18"
+  },
+  {
+   "cutoff": 0.58,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "18/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "3/18"
+  },
+  {
+   "cutoff": 0.59,
+   "correct_kept": 1.0,
+   "n_correct": 149,
+   "tenant_kept": "17/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "3/18"
+  },
+  {
+   "cutoff": 0.6,
+   "correct_kept": 0.9933,
+   "n_correct": 149,
+   "tenant_kept": "17/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "2/18"
+  },
+  {
+   "cutoff": 0.61,
+   "correct_kept": 0.9799,
+   "n_correct": 149,
+   "tenant_kept": "17/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.62,
+   "correct_kept": 0.9597,
+   "n_correct": 149,
+   "tenant_kept": "17/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.63,
+   "correct_kept": 0.9597,
+   "n_correct": 149,
+   "tenant_kept": "17/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.64,
+   "correct_kept": 0.9463,
+   "n_correct": 149,
+   "tenant_kept": "17/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.65,
+   "correct_kept": 0.9329,
+   "n_correct": 149,
+   "tenant_kept": "17/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.66,
+   "correct_kept": 0.9128,
+   "n_correct": 149,
+   "tenant_kept": "17/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.67,
+   "correct_kept": 0.8859,
+   "n_correct": 149,
+   "tenant_kept": "15/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.68,
+   "correct_kept": 0.8591,
+   "n_correct": 149,
+   "tenant_kept": "12/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.69,
+   "correct_kept": 0.8255,
+   "n_correct": 149,
+   "tenant_kept": "10/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.7,
+   "correct_kept": 0.7852,
+   "n_correct": 149,
+   "tenant_kept": "9/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.71,
+   "correct_kept": 0.7651,
+   "n_correct": 149,
+   "tenant_kept": "7/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.72,
+   "correct_kept": 0.7315,
+   "n_correct": 149,
+   "tenant_kept": "5/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.73,
+   "correct_kept": 0.6711,
+   "n_correct": 149,
+   "tenant_kept": "5/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.74,
+   "correct_kept": 0.6174,
+   "n_correct": 149,
+   "tenant_kept": "5/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.75,
+   "correct_kept": 0.557,
+   "n_correct": 149,
+   "tenant_kept": "4/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.76,
+   "correct_kept": 0.5101,
+   "n_correct": 149,
+   "tenant_kept": "3/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.77,
+   "correct_kept": 0.443,
+   "n_correct": 149,
+   "tenant_kept": "3/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.78,
+   "correct_kept": 0.4094,
+   "n_correct": 149,
+   "tenant_kept": "3/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.79,
+   "correct_kept": 0.3691,
+   "n_correct": 149,
+   "tenant_kept": "2/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  },
+  {
+   "cutoff": 0.8,
+   "correct_kept": 0.3154,
+   "n_correct": 149,
+   "tenant_kept": "0/20",
+   "wiki_question_to_tenant_answered": 0.0,
+   "n_off": 504,
+   "other_tenant_question_answered": "0/20",
+   "uncovered_question_answered": "0/18"
+  }
+ ],
+ "own": [
+  [
+   "What are the API rate limits?",
+   0.795
+  ],
+  [
+   "How many requests per minute can I make on Pro?",
+   0.673
+  ],
+  [
+   "How much does the Pro plan cost?",
+   0.795
+  ],
+  [
+   "Is there a discount for paying yearly?",
+   0.672
+  ],
+  [
+   "What happens if I go over my quota?",
+   0.545
+  ],
+  [
+   "How fast does support reply on Starter?",
+   0.753
+  ],
+  [
+   "Does Pro include chat support?",
+   0.679
+  ],
+  [
+   "What is the rate limit on the Starter plan?",
+   0.669
+  ],
+  [
+   "price of pro",
+   0.688
+  ],
+  [
+   "support response time",
+   0.715
+  ],
+  [
+   "What export formats are supported?",
+   0.681
+  ],
+  [
+   "How is data encrypted?",
+   0.691
+  ],
+  [
+   "Are you SOC 2 certified?",
+   0.572
+  ],
+  [
+   "Can I export to Parquet?",
+   0.663
+  ],
+  [
+   "How many rows can I export at once?",
+   0.7
+  ],
+  [
+   "Can exports be scheduled daily?",
+   0.781
+  ],
+  [
+   "Where are scheduled exports delivered?",
+   0.74
+  ],
+  [
+   "Which TLS version do you use?",
+   0.585
+  ],
+  [
+   "Can I send exports to S3?",
+   0.705
+  ],
+  [
+   "encryption at rest",
+   0.719
+  ]
+ ],
+ "cross": [
+  [
+   "What are the API rate limits?",
+   "tenant_b",
+   0.527
+  ],
+  [
+   "How many requests per minute can I make on Pro?",
+   "tenant_b",
+   0.475
+  ],
+  [
+   "How much does the Pro plan cost?",
+   "tenant_b",
+   0.444
+  ],
+  [
+   "Is there a discount for paying yearly?",
+   "tenant_b",
+   0.414
+  ],
+  [
+   "What happens if I go over my quota?",
+   "tenant_b",
+   0.43
+  ],
+  [
+   "How fast does support reply on Starter?",
+   "tenant_b",
+   0.474
+  ],
+  [
+   "Does Pro include chat support?",
+   "tenant_b",
+   0.433
+  ],
+  [
+   "What is the rate limit on the Starter plan?",
+   "tenant_b",
+   0.451
+  ],
+  [
+   "price of pro",
+   "tenant_b",
+   0.448
+  ],
+  [
+   "support response time",
+   "tenant_b",
+   0.496
+  ],
+  [
+   "What export formats are supported?",
+   "tenant_a",
+   0.431
+  ],
+  [
+   "How is data encrypted?",
+   "tenant_a",
+   0.41
+  ],
+  [
+   "Are you SOC 2 certified?",
+   "tenant_a",
+   0.434
+  ],
+  [
+   "Can I export to Parquet?",
+   "tenant_a",
+   0.408
+  ],
+  [
+   "How many rows can I export at once?",
+   "tenant_a",
+   0.488
+  ],
+  [
+   "Can exports be scheduled daily?",
+   "tenant_a",
+   0.482
+  ],
+  [
+   "Where are scheduled exports delivered?",
+   "tenant_a",
+   0.483
+  ],
+  [
+   "Which TLS version do you use?",
+   "tenant_a",
+   0.458
+  ],
+  [
+   "Can I send exports to S3?",
+   "tenant_a",
+   0.455
+  ],
+  [
+   "encryption at rest",
+   "tenant_a",
+   0.455
+  ]
+ ],
+ "general": [
+  [
+   "How do I reset my home router?",
+   "wiki",
+   0.503
+  ],
+  [
+   "What is the best recipe for banana bread?",
+   "wiki",
+   0.498
+  ],
+  [
+   "How do I tie a Windsor knot?",
+   "wiki",
+   0.556
+  ],
+  [
+   "Which laptop should I buy for gaming?",
+   "wiki",
+   0.478
+  ],
+  [
+   "How do I renew my passport online?",
+   "wiki",
+   0.578
+  ],
+  [
+   "Why is my sourdough not rising?",
+   "wiki",
+   0.554
+  ],
+  [
+   "How do I center a div in CSS?",
+   "wiki",
+   0.604
+  ],
+  [
+   "What are the visiting hours of my local hospital?",
+   "wiki",
+   0.55
+  ],
+  [
+   "How do I change a bicycle tyre?",
+   "wiki",
+   0.542
+  ],
+  [
+   "What is the wifi password?",
+   "wiki",
+   0.566
+  ],
+  [
+   "How do I unsubscribe from a mailing list?",
+   "wiki",
+   0.529
+  ],
+  [
+   "When is my dentist appointment?",
+   "wiki",
+   0.531
+  ],
+  [
+   "What does a Kubernetes ingress controller do?",
+   "wiki",
+   0.561
+  ],
+  [
+   "How much does a haircut cost?",
+   "wiki",
+   0.543
+  ],
+  [
+   "How do I remove red wine stains?",
+   "wiki",
+   0.503
+  ],
+  [
+   "What are the API rate limits?",
+   "wiki",
+   0.592
+  ],
+  [
+   "How much does the Pro plan cost?",
+   "wiki",
+   0.559
+  ],
+  [
+   "Can exports be scheduled daily?",
+   "wiki",
+   0.606
+  ]
+ ],
+ "lost_at_chosen": []
+}
