@@ -28,7 +28,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%230a1c28%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27Arial%27%20text-anchor%3D%27middle%27%20font-size%3D%2728%27%20font-weight%3D%27bold%27%20fill%3D%27%2374e9d7%27%3ER%3C%2Ftext%3E%3C%2Fsvg%3E">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://su394611-del.github.io/#author","name":"Sudhanshu Shukla","url":"https://su394611-del.github.io/sudhanshu-shukla/","sameAs":["https://www.linkedin.com/in/sudhanshu4284","https://github.com/su394611-del","https://huggingface.co/sudhanshu42844","https://dev.to/sudhanshu_shukla_b32404a1","https://orcid.org/0009-0008-1660-1544"]},{"@type":"WebSite","@id":"https://su394611-del.github.io/#website","name":"Sudhanshu Shukla's AI Lab","url":"https://su394611-del.github.io/","inLanguage":"en","creator":{"@id":"https://su394611-del.github.io/#author"}},{"@type":"WebPage","@id":"https://su394611-del.github.io/RAG-service/#page","url":"https://su394611-del.github.io/RAG-service/","name":"Multi-Tenant RAG with FastAPI & Qdrant | Sudhanshu Shukla","description":"Explore tenant-filtered vector search, BGE embeddings and semantic caching in Sudhanshu Shukla’s Python retrieval service, with FastAPI examples.","inLanguage":"en","author":{"@id":"https://su394611-del.github.io/#author"},"about":{"@id":"https://su394611-del.github.io/RAG-service/#software"},"isPartOf":{"@id":"https://su394611-del.github.io/#website"},"mainEntity":{"@id":"https://su394611-del.github.io/RAG-service/#software"},"breadcrumb":{"@id":"https://su394611-del.github.io/RAG-service/#breadcrumb"}},{"@type":"SoftwareSourceCode","@id":"https://su394611-del.github.io/RAG-service/#software","name":"Multi-Tenant RAG Retrieval Service","description":"Multi-tenant RAG-oriented retrieval in Python using FastAPI, Qdrant, BGE Sentence Transformers, tenant-filtered vector search, semantic caching, and local API examples.","codeRepository":"https://github.com/su394611-del/RAG-service","url":"https://su394611-del.github.io/RAG-service/","programmingLanguage":"Python","runtimePlatform":"Python 3.12","license":"https://www.apache.org/licenses/LICENSE-2.0","author":{"@id":"https://su394611-del.github.io/#author"},"keywords":["multi-tenant retrieval","Qdrant","FastAPI","Sentence Transformers","semantic cache","BGE embeddings","retrieval augmented generation"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"AI Lab","item":"https://su394611-del.github.io/"},{"@type":"ListItem","position":2,"name":"Multi-Tenant RAG Retrieval","item":"https://su394611-del.github.io/RAG-service/"}],"@id":"https://su394611-del.github.io/RAG-service/#breadcrumb"}]}</script>
   <link rel="stylesheet" href="page.css">
-<link rel="stylesheet" href="rag-demo.css?v=2">
+<link rel="stylesheet" href="rag-demo.css?v=3">
 <link rel="stylesheet" href="ss-contact-styles.css">
 
 <link rel="stylesheet" href="ai-lab-home-navigation.css">
@@ -97,7 +97,7 @@
 <div class="rag-examples" role="group" aria-label="Example questions"></div>
 <p class="rag-status" role="status"></p>
 <div class="rag-result" hidden></div>
-<p class="rag-local"><a class="btn btn-outline" href="#quickstart">Run it locally <span aria-hidden="true">↓</span></a></p>
+<p class="rag-local"><a class="btn btn-outline" href="#local-app">Run it locally <span aria-hidden="true">↓</span></a></p>
 <p class="rag-note">Answers are quoted from the best matching passage; no language model writes them, and they can be wrong. Your question goes to my <a href="https://huggingface.co/spaces/sudhanshu42844/rag-service" target="_blank" rel="noopener noreferrer">Hugging Face Space</a>, which doesn't save it. Don't enter personal information.</p>
 </div>
 <div class="cards">
@@ -108,7 +108,33 @@
 <div role="group" class="stats" data-presentation="margin-22px-0-0" aria-label="Latest automated notebook run"><div class="stat"><b>3,217</b><small>Wikipedia passages indexed</small></div><div class="stat"><b>0</b><small>Cross-tenant passages returned</small></div><div class="stat"><b>49.5% / 62%</b><small>Answer in top 1 / top 5 passages (200 questions)</small></div><div class="stat"><b>0.54</b><small>Mean reciprocal rank</small></div></div>
 <p class="muted-note" data-presentation="margin-14px-0-0-max-width-880px">Figures from the latest automated run of the notebook on GitHub Actions (CPU), which re-executes it after every change to the code. The accuracy measure is strict: the dataset's reference answer must appear verbatim in a retrieved passage. Prefer scripts? <code>python cloud/run_rag_cloud.py</code> runs the same pipeline; add <code>--ask "your question" --generate</code> for a cited answer (free Gemini in Colab, Claude with your <code>ANTHROPIC_API_KEY</code>, or the Gemini API with <code>GEMINI_API_KEY</code>).</p>
 </section>
-<section class="wrap block" id="quickstart" aria-labelledby="quickstart-title"><div class="sectionhead"><div><p class="kicker">06 / Getting started</p><h2 id="quickstart-title">Run it locally.</h2><p class="sectiondesc">Clone the repository, install dependencies, check the environment, and run either an offline test or the model-backed demonstration. The first real demo downloads embedding model weights.</p></div><span class="section-side">Windows PowerShell</span></div>
+<section class="wrap block" id="quickstart" aria-labelledby="quickstart-title"><div class="sectionhead"><div><p class="kicker">06 / Getting started</p><h2 id="quickstart-title">Run it locally.</h2><p class="sectiondesc">Run the live demo app in your browser, or explore the original service from the terminal.</p></div><span class="section-side">Windows · Mac · Linux</span></div>
+<div class="local-app" id="local-app"><h3>Run the live demo app on your computer</h3>
+<p class="sectiondesc">This is the app behind the question box above, with its own page in your browser. You need Git and Python 3.12. After setup, questions are answered on your computer.</p>
+<div class="local-grid"><div class="terminal"><div class="terminalbar"><span>WINDOWS / POWERSHELL</span><button class="copy" type="button" data-copy-target="local-win" aria-label="Copy Windows commands">Copy</button></div><pre><code id="local-win">git clone https://github.com/su394611-del/RAG-service.git
+cd RAG-service\space
+
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+# Download the model and build the index (first time only)
+.\.venv\Scripts\python.exe build_index.py
+
+# Start the app
+.\.venv\Scripts\python.exe -m uvicorn app:app --port 7860</code></pre></div><div class="terminal"><div class="terminalbar"><span>MAC AND LINUX / TERMINAL</span><button class="copy" type="button" data-copy-target="local-nix" aria-label="Copy Mac and Linux commands">Copy</button></div><pre><code id="local-nix">git clone https://github.com/su394611-del/RAG-service.git
+cd RAG-service/space
+
+python3.12 -m venv .venv
+.venv/bin/python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+.venv/bin/python -m pip install -r requirements.txt
+
+# Download the model and build the index (first time only)
+.venv/bin/python build_index.py
+
+# Start the app
+.venv/bin/python -m uvicorn app:app --port 7860</code></pre></div></div>
+<p class="sectiondesc">When the terminal says “Uvicorn running”, open <a href="http://localhost:7860" target="_blank" rel="noopener noreferrer">http://localhost:7860</a>. Press Ctrl+C in the terminal to stop it. The first setup downloads Python packages, the embedding model and the Wikipedia passages. Allow about 5 minutes and 2 GB of disk space.</p></div>
+<h3 class="local-more">Explore the original service in the terminal (Windows)</h3>
 <div class="setup"><div class="terminal"><div class="terminalbar"><span>POWERSHELL / LOCAL SETUP</span><button class="copy" type="button" data-copy-target="rag-command" aria-label="Copy PowerShell commands">Copy</button></div><pre><code id="rag-command">git clone https://github.com/su394611-del/RAG-service.git
 cd RAG-service
 
