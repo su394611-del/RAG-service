@@ -4,6 +4,7 @@ ARG REV=391d7ef5d27f676949c8d157d30af140432d8fa7
 RUN useradd -m -u 1000 user
 USER user
 ENV HOME=/home/user PATH=/home/user/.local/bin:$PATH HF_HOME=/home/user/hf GRADIO_ANALYTICS_ENABLED=False
+RUN mkdir -p /home/user/app
 WORKDIR /home/user/app
 ADD --chown=user https://github.com/su394611-del/RAG-service/archive/${REV}.tar.gz /tmp/src.tar.gz
 RUN tar xzf /tmp/src.tar.gz --strip-components=1
