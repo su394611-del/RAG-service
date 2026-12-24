@@ -26,3 +26,4 @@
 .rag-demo .rag-note{margin:16px 0 0;font-size:13px}
 .rag-note a{color:var(--teal);text-decoration:underline}
 @media(max-width:600px){.rag-demo{padding:18px}.rag-ask{flex-direction:column}}
+.rag-demo .rag-local{margin:16px 0 0}.rag-demo .rag-local .btn{color:var(--text)}
