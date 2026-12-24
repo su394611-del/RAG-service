@@ -27,3 +27,10 @@
 .rag-note a{color:var(--teal);text-decoration:underline}
 @media(max-width:600px){.rag-demo{padding:18px}.rag-ask{flex-direction:column}}
 .rag-demo .rag-local{margin:16px 0 0}.rag-demo .rag-local .btn{color:var(--text)}
+/* Local setup for the live demo app. */
+.local-app{margin:0 0 40px;scroll-margin-top:130px}
+.local-app h3,.local-more{margin:0;font-size:20px;letter-spacing:-.02em}
+.local-more{margin-bottom:18px}
+.local-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;margin-top:20px}
+.local-app .sectiondesc a{color:var(--teal);text-decoration:underline}
+@media(max-width:820px){.local-grid{grid-template-columns:minmax(0,1fr)}}

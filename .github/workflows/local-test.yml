@@ -1,0 +1,13 @@
+name: Local commands test
+on: {push: {branches: [tune/score-cutoff]}}
+permissions: {contents: read}
+jobs:
+  t:
+    strategy: {fail-fast: false, matrix: {os: [ubuntu-latest, macos-latest, windows-latest]}}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python -u .github/local_test.py
