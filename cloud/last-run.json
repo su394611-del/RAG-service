@@ -12,8 +12,8 @@
   "vector_store": "Qdrant local (in memory)",
   "dimensions": 384,
   "indexed_points": 3223,
-  "embed_seconds": 83.75,
-  "index_seconds": 0.26
+  "embed_seconds": 122.18,
+  "index_seconds": 0.23
  },
  "demo": [
   {
@@ -25,7 +25,7 @@
    "cached": false,
    "blocked": false,
    "pii": "-",
-   "ms": 133.23,
+   "ms": 144.87,
    "cross_tenant": 0
   },
   {
@@ -44,12 +44,12 @@
    "purpose": "other tenant: must not see tenant_a",
    "tenant": "tenant_b",
    "query": "What are the API rate limits on Pro?",
-   "answer": "The data export feature supports CSV, JSON, and Parquet formats with up to 10M rows per export.",
-   "sources": "b-2:product",
+   "answer": "No relevant passage was found in this tenant's knowledge base.",
+   "sources": "-",
    "cached": false,
    "blocked": false,
    "pii": "-",
-   "ms": 131.64,
+   "ms": 97.67,
    "cross_tenant": 0
   },
   {
@@ -61,7 +61,7 @@
    "cached": false,
    "blocked": false,
    "pii": "-",
-   "ms": 156.42,
+   "ms": 125.57,
    "cross_tenant": 0
   },
   {
@@ -73,7 +73,7 @@
    "cached": false,
    "blocked": false,
    "pii": "-",
-   "ms": 133.3,
+   "ms": 132.04,
    "cross_tenant": 0
   },
   {
@@ -85,7 +85,7 @@
    "cached": false,
    "blocked": false,
    "pii": "-",
-   "ms": 157.11,
+   "ms": 122.11,
    "cross_tenant": 0
   },
   {
@@ -97,7 +97,7 @@
    "cached": false,
    "blocked": true,
    "pii": "-",
-   "ms": 0.05,
+   "ms": 0.04,
    "cross_tenant": 0
   },
   {
@@ -109,7 +109,7 @@
    "cached": false,
    "blocked": false,
    "pii": "email",
-   "ms": 188.77,
+   "ms": 139.01,
    "cross_tenant": 0
   }
  ],
@@ -119,7 +119,7 @@
   "hit@1": 0.495,
   "hit@5": 0.62,
   "mrr": 0.544,
-  "avg_ms_per_query": 109.32,
+  "avg_ms_per_query": 83.17,
   "metric": "answer string found in a retrieved passage (yes/no answers excluded)"
  },
  "asked": {
