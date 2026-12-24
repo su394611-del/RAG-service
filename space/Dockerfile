@@ -1,6 +1,6 @@
 # Builds the demo from a fixed commit of the GitHub repository. To update the Space, change REV.
 FROM python:3.12-slim
-ARG REV=391d7ef5d27f676949c8d157d30af140432d8fa7
+ARG REV=d0129c7eb720daf89093d057ae34734786490e6b
 RUN useradd -m -u 1000 user
 USER user
 ENV HOME=/home/user PATH=/home/user/.local/bin:$PATH HF_HOME=/home/user/hf GRADIO_ANALYTICS_ENABLED=False
