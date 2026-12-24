@@ -35,6 +35,45 @@ python cloud/run_rag_cloud.py --self-test      # offline checks, no downloads
 | `cloud/build_notebook.py` | Rebuilds the notebook from `rag_cloud.py` (`--check` verifies it is in sync) |
 | `binder/requirements.txt` | CPU environment for Binder and the CI run |
 
+## Run the live demo app on your computer
+
+The app behind the "Ask the RAG service" box on the project page is in `space/`. You need Git and Python 3.12.
+
+**Windows (PowerShell)**
+
+```powershell
+git clone https://github.com/su394611-del/RAG-service.git
+cd RAG-service\space
+
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+# Download the model and build the index (first time only)
+.\.venv\Scripts\python.exe build_index.py
+
+# Start the app
+.\.venv\Scripts\python.exe -m uvicorn app:app --port 7860
+```
+
+**Mac and Linux**
+
+```sh
+git clone https://github.com/su394611-del/RAG-service.git
+cd RAG-service/space
+
+python3.12 -m venv .venv
+.venv/bin/python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+.venv/bin/python -m pip install -r requirements.txt
+
+# Download the model and build the index (first time only)
+.venv/bin/python build_index.py
+
+# Start the app
+.venv/bin/python -m uvicorn app:app --port 7860
+```
+
+Then open http://localhost:7860. Press Ctrl+C in the terminal to stop it.
+
 ## Features
 
 - **Tenant-filtered vector retrieval** using Qdrant payload filters.

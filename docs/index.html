@@ -125,6 +125,7 @@ py -3.12 -m venv .venv
 cd RAG-service/space
 
 python3.12 -m venv .venv
+.venv/bin/python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
 .venv/bin/python -m pip install -r requirements.txt
 
 # Download the model and build the index (first time only)
@@ -132,7 +133,7 @@ python3.12 -m venv .venv
 
 # Start the app
 .venv/bin/python -m uvicorn app:app --port 7860</code></pre></div></div>
-<p class="sectiondesc">When the terminal says “Uvicorn running”, open <a href="http://localhost:7860" target="_blank" rel="noopener noreferrer">http://localhost:7860</a>. Press Ctrl+C in the terminal to stop it. The first setup downloads Python packages, the embedding model and the Wikipedia passages.</p></div>
+<p class="sectiondesc">When the terminal says “Uvicorn running”, open <a href="http://localhost:7860" target="_blank" rel="noopener noreferrer">http://localhost:7860</a>. Press Ctrl+C in the terminal to stop it. The first setup downloads Python packages, the embedding model and the Wikipedia passages. Allow about 5 minutes and 2 GB of disk space.</p></div>
 <h3 class="local-more">Explore the original service in the terminal (Windows)</h3>
 <div class="setup"><div class="terminal"><div class="terminalbar"><span>POWERSHELL / LOCAL SETUP</span><button class="copy" type="button" data-copy-target="rag-command" aria-label="Copy PowerShell commands">Copy</button></div><pre><code id="rag-command">git clone https://github.com/su394611-del/RAG-service.git
 cd RAG-service
