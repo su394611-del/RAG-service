@@ -1,0 +1,28 @@
+/* "Ask the RAG service" live demo. */
+.rag-demo{margin:0 0 22px;padding:26px;border:1px solid var(--stroke2);border-radius:18px;background:linear-gradient(140deg,#122c37,#0c202a)}
+.rag-demo h3{margin:0 0 6px;font-size:20px;letter-spacing:-.02em}
+.rag-demo p{margin:0 0 16px;color:var(--muted);font-size:14px}
+.rag-demo fieldset{margin:0 0 16px;padding:0;border:0;min-width:0}
+.rag-demo legend,.rag-demo .rag-label{display:block;margin:0 0 8px;padding:0;font-size:13px;font-weight:800;color:var(--text)}
+.rag-tenants,.rag-examples{display:flex;flex-wrap:wrap;gap:8px}
+.rag-tenants label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--stroke2);border-radius:10px;font-size:13px;font-weight:700;cursor:pointer}
+.rag-tenants label:has(input:checked){border-color:var(--teal);background:#143d48}
+.rag-tenants input{width:18px;height:18px;margin:0;accent-color:var(--teal)}
+.rag-ask{display:flex;gap:10px}
+.rag-ask input{flex:1;min-width:0;min-height:48px;padding:0 14px;border:1px solid #5d7f8d;border-radius:10px;background:#07121a;color:var(--text);font:inherit;font-size:16px}
+.rag-tenants input:focus-visible,.rag-ask input:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.rag-ask .btn[disabled]{opacity:.6;cursor:progress;transform:none}
+.rag-examples{margin:12px 0 0}
+.rag-examples button{min-height:44px;padding:0 13px;border:1px solid var(--stroke2);border-radius:999px;background:none;color:#cfe3ea;font-size:13px}
+.rag-examples button:hover{border-color:var(--teal);color:#fff}
+.rag-demo .rag-status{min-height:22px;margin:14px 0 0;font-size:13px}
+.rag-status.is-error{color:#ffb4a8}
+.rag-result{margin-top:14px;padding:18px;border:1px solid var(--stroke2);border-radius:12px;background:#07161f}
+.rag-demo .rag-answer{margin:0;color:var(--text);font-size:16px;overflow-wrap:anywhere}
+.rag-demo .rag-meta{margin:8px 0 0;font-size:13px}
+.rag-result ol{display:grid;gap:12px;margin:16px 0 0;padding:16px 0 0;border-top:1px solid var(--stroke);list-style:none}
+.rag-result li{color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.rag-result li strong{display:block;color:#8de7db}
+.rag-demo .rag-note{margin:16px 0 0;font-size:13px}
+.rag-note a{color:var(--teal);text-decoration:underline}
+@media(max-width:600px){.rag-demo{padding:18px}.rag-ask{flex-direction:column}}
