@@ -34,6 +34,7 @@
 <link rel="stylesheet" href="ai-lab-home-navigation.css">
 <!-- ailab:head:start --><script defer src="/assets/vue-3.5.13.global.prod.js"></script><link rel="stylesheet" href="/assets/ailab-chrome.css?v=20261223-p16"><script src="/assets/ailab-chrome.js?v=20261223-p16" defer></script><script defer src="/assets/privacy.js?v=20261124-consent2"></script><link rel="alternate" type="application/rss+xml" title="Sudhanshu Shukla’s AI Lab" href="https://su394611-del.github.io/feed.xml"><!-- ailab:head:end -->
 <link rel="stylesheet" href="page-details.css">
+<link rel="stylesheet" href="/assets/diagrams/diagrams.css?v=20261230-1">
 </head>
   
 <body>
@@ -74,7 +75,197 @@
  <div class="archstep"><span class="digit">05</span><b>Embeddings</b><p>BGE-small-en-v1.5</p></div>
  <div class="archstep"><span class="digit">06</span><b>Qdrant retrieval</b><p>Cosine + tenant filter</p></div>
  <div class="archstep"><span class="digit">07</span><b>Evidence response</b><p>Excerpts and sources</p></div>
- </div><p class="archfoot"><strong>Retrieval, not generation:</strong> the current implementation returns matching knowledge-base excerpts. It does not call a generative language model to compose final answers. Example records are fictional and intended for demonstrations.</p></div></section>
+ </div><p class="archfoot"><strong>Retrieval, not generation:</strong> the current implementation returns matching knowledge-base excerpts. It does not call a generative language model to compose final answers. Example records are fictional and intended for demonstrations.</p></div>
+<!-- diagrams:start · from the project wiki, by su394611-del.github.io/tools/diagrams/build.py -->
+<div class="dia-set" v-pre>
+<h3 class="dia-heading">Interactive diagrams</h3>
+<p class="dia-lead">Zoom in, drag around, or select a box to see what it connects to. More in the <a href="https://github.com/su394611-del/RAG-service/wiki" target="_blank" rel="noopener noreferrer">project wiki</a>.</p>
+<div class="dia-tabs" role="tablist" aria-label="Diagrams" hidden><button type="button" role="tab" id="dia-tab-1" aria-controls="dia-panel-1">System</button><button type="button" role="tab" id="dia-tab-2" aria-controls="dia-panel-2">Classes</button><button type="button" role="tab" id="dia-tab-3" aria-controls="dia-panel-3">Query sequence</button></div>
+<div class="dia-panel" id="dia-panel-1" role="tabpanel" aria-labelledby="dia-tab-1">
+<p class="dia-cap">How a query passes the API checks, guards, cache and tenant-filtered search before excerpts are returned.</p>
+<div class="dia" tabindex="0" role="region" aria-label="Diagram: System"><pre class="mermaid" data-label="System diagram" data-w="2000" data-h="1400">
+flowchart TB
+  client[&quot;API client / local demo / notebook&quot;]
+  subgraph HTTP[&quot;FastAPI boundary - API mode only&quot;]
+    endpoint[&quot;POST /v1/query&quot;]
+    auth[&quot;HTTPBearer: token mapped to tenant_id&quot;]
+    limits[&quot;SlowAPI: 60 requests/min per client IP&quot;]
+  end
+  subgraph Runtime[&quot;Python process: RAGService&quot;]
+    guard[&quot;PromptInjectionDetector: heuristic blocking&quot;]
+    pii[&quot;PIIFilter: redact query&quot;]
+    cache[&quot;SemanticCache: tenant + session + top_k / TTL&quot;]
+    embed[&quot;SentenceTransformer: BAAI/bge-small-en-v1.5&quot;]
+    retrieve[&quot;retrieve: query_points with tenant_id filter&quot;]
+    extract[&quot;Extractive excerpt response + output redaction&quot;]
+    metrics[&quot;SystemMonitor: counters, latency, RAM&quot;]
+  end
+  subgraph Storage[&quot;Local demo resources&quot;]
+    qdrant[(&quot;Qdrant local or in-memory / cosine vectors&quot;)]
+    kb[&quot;4 fictional tenant-tagged KB documents&quot;]
+  end
+  client --&gt; endpoint
+  endpoint --&gt; auth --&gt; limits --&gt; guard
+  guard --&gt;|&quot;allowed&quot;| pii --&gt; cache
+  cache --&gt;|&quot;miss&quot;| embed --&gt; retrieve --&gt; qdrant
+  qdrant --&gt; retrieve --&gt; extract --&gt; cache
+  cache --&gt;|&quot;hit or stored result&quot;| response[&quot;RAGResponse: excerpts, sources, latency, cached, request_id&quot;]
+  guard --&gt;|&quot;blocked&quot;| response
+  metrics -.-&gt; response
+  guard -.-&gt; metrics
+  cache -.-&gt; metrics
+  kb --&gt;|&quot;embedded and upserted at startup&quot;| qdrant
+</pre></div>
+</div>
+<div class="dia-panel" id="dia-panel-2" role="tabpanel" aria-labelledby="dia-tab-2">
+<p class="dia-cap">The Python classes behind the service, with their main fields and methods.</p>
+<div class="dia" tabindex="0" role="region" aria-label="Diagram: Classes"><pre class="mermaid" data-label="Classes diagram" data-w="1215" data-h="1806">
+classDiagram
+  direction LR
+  class RAGRequest {
+    +str query
+    +str tenant_id
+    +str session_id
+    +int top_k
+    +int max_tokens
+    +__post_init__()
+  }
+  class RAGResponse {
+    +str query
+    +str response
+    +list sources
+    +float latency_ms
+    +bool cached
+    +str request_id
+  }
+  class RAGService {
+    +encoder
+    +client
+    +documents
+    +cache
+    +pii
+    +injection
+    +monitor
+    +float retrieval_min_score
+    -_initialize_collection()
+    +retrieve(query, tenant_id, top_k)
+    +handle(request) RAGResponse
+    -_extractive_stub(docs) str
+  }
+  class SemanticCache {
+    +float threshold
+    +int ttl
+    +int max_size
+    -list _entries
+    -RLock _lock
+    +get(query, tenant_id, session_id, top_k)
+    +set(query, tenant_id, response, sources, session_id, top_k)
+    +stats(tenant_id)
+    -_evict()
+  }
+  class CacheEntry {
+    +str tenant_id
+    +str session_id
+    +str query
+    +ndarray embedding
+    +str response
+    +list sources
+    +int top_k
+    +float timestamp
+  }
+  class PIIFilter {
+    +detect(text)
+    +redact(text)
+    -_luhn(text)
+    -_valid_match(name, match)
+  }
+  class PromptInjectionDetector {
+    +check(text)
+  }
+  class SystemMonitor {
+    +int requests
+    +int errors
+    +int cache_hits
+    +int blocked_injections
+    +int pii_detections
+    +float total_latency_ms
+    +record(latency_ms, flags)
+    +report(cache)
+  }
+  class QdrantClient {
+    +query_points(...)
+    +upsert(...)
+  }
+  RAGService ..&gt; RAGRequest : consumes
+  RAGService ..&gt; RAGResponse : produces
+  RAGService *-- SemanticCache
+  RAGService *-- PIIFilter
+  RAGService *-- PromptInjectionDetector
+  RAGService *-- SystemMonitor
+  SemanticCache &quot;1&quot; o-- &quot;0..*&quot; CacheEntry
+  RAGService --&gt; QdrantClient : uses
+</pre></div>
+</div>
+<div class="dia-panel" id="dia-panel-3" role="tabpanel" aria-labelledby="dia-tab-3">
+<p class="dia-cap">The order of calls for one query, including blocked requests and cache hits.</p>
+<div class="dia" tabindex="0" role="region" aria-label="Diagram: Query sequence"><pre class="mermaid" data-label="Query sequence diagram" data-w="2383" data-h="2086">
+sequenceDiagram
+  autonumber
+  actor Caller
+  participant API as FastAPI
+  participant Service as RAGService.handle
+  participant Injection as PromptInjectionDetector
+  participant PII as PIIFilter
+  participant Cache as SemanticCache
+  participant Embed as SentenceTransformer
+  participant Q as Qdrant
+  participant Monitor as SystemMonitor
+  alt HTTP API mode
+    Caller-&gt;&gt;API: POST /v1/query + Bearer token
+    API-&gt;&gt;API: authenticate tenant and validate / rate-limit request
+    API-&gt;&gt;Service: handle(RAGRequest with derived tenant_id)
+  else direct Python invocation
+    Caller-&gt;&gt;Service: handle(RAGRequest)
+  end
+  Service-&gt;&gt;Injection: check(raw query)
+  alt injection heuristic matches
+    Injection--&gt;&gt;Service: blocked
+    Service-&gt;&gt;Service: set fixed refusal-style response
+  else query allowed
+    Service-&gt;&gt;PII: redact(raw query)
+    PII--&gt;&gt;Service: sanitized query
+    Service-&gt;&gt;Cache: get(query, tenant, session, top_k)
+    opt same-scope cache records exist, no exact match
+      Cache-&gt;&gt;Embed: encode(query) for semantic similarity
+      Embed--&gt;&gt;Cache: normalized vector
+    end
+    alt cache hit
+      Cache--&gt;&gt;Service: stored response and sources
+    else cache miss
+      Cache--&gt;&gt;Service: miss
+      Service-&gt;&gt;Embed: encode(sanitized query)
+      Embed--&gt;&gt;Service: normalized query vector
+      Service-&gt;&gt;Q: query_points(tenant filter, score threshold 0.45)
+      Q--&gt;&gt;Service: scored passages
+      Service-&gt;&gt;Service: form extractive excerpts + source IDs
+      Service-&gt;&gt;PII: redact(excerpt response)
+      PII--&gt;&gt;Service: sanitized response
+      Service-&gt;&gt;Cache: set(query, tenant, session, top_k, response)
+      Cache-&gt;&gt;Embed: encode(query) for cache vector
+    end
+  end
+  Service-&gt;&gt;Monitor: record latency, cache, PII, block and error flags
+  alt HTTP API mode
+    Service--&gt;&gt;API: RAGResponse
+    API--&gt;&gt;Caller: JSON response
+  else direct Python invocation
+    Service--&gt;&gt;Caller: RAGResponse
+  end
+</pre></div>
+</div>
+</div>
+<!-- diagrams:end -->
+</section>
 <section class="wrap block" aria-labelledby="engineering-title"><div class="sectionhead"><div><p class="kicker">03 / Engineering details</p><h2 id="engineering-title">Built for reproducible exploration.</h2><p class="sectiondesc">The workflow separates retrieval behavior, simple defenses and operational instrumentation so each can be inspected directly in code.</p></div></div>
 <div class="split"><article class="feature-panel"><h3>Retrieval and isolation</h3><p>Core algorithmic and data-layer ideas in the repository.</p><ul class="bullets"><li>Vector representation with <code>BAAI/bge-small-en-v1.5</code></li><li>Qdrant payload conditions based on <code>tenant_id</code></li><li>Cosine-similarity nearest-neighbor passage search</li><li>Tenant and session scope in the process-memory cache</li><li>Cache expiration using a time-to-live policy</li><li>Optional local Qdrant persistence through <code>QDRANT_PATH</code></li></ul></article>
 <article class="feature-panel"><h3>API and observability</h3><p>Operational concepts for local experimentation.</p><ul class="bullets"><li>FastAPI routes for query, health and cache statistics</li><li>Per-tenant bearer tokens read from environment variables</li><li>Client-IP rate limiting in the demonstration</li><li>Request count, error, latency and cache-hit metrics</li><li>Optional process-memory metrics</li><li>Offline checks of isolation, caching and validation behavior</li></ul></article></div></section>
@@ -181,5 +372,7 @@ py -3.12 -m venv .venv-rag
 <script src="rag-demo.js"></script>
 <script src="contact-frame.js"></script>
 
+<script defer src="/assets/diagrams/view.js?v=20261230-1"></script>
+<script defer src="/assets/diagrams/diagrams.js?v=20261230-1"></script>
 </body>
 </html>
