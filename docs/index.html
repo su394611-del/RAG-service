@@ -79,7 +79,7 @@
 <!-- diagrams:start · from the project wiki, by su394611-del.github.io/tools/diagrams/build.py -->
 <div class="dia-set" v-pre>
 <h3 class="dia-heading">Interactive diagrams</h3>
-<p class="dia-lead">Zoom in, drag around, or select a box to see what it connects to. More in the <a href="https://github.com/su394611-del/RAG-service/wiki" target="_blank" rel="noopener noreferrer">project wiki</a>.</p>
+<p class="dia-lead">Zoom in, drag around, or select a box to see what it connects to. For more, see the <a href="/RAG-service/design/">system diagram</a>, <a href="/RAG-service/design/flow/">flow diagrams</a>, <a href="/RAG-service/design/hld/">high-level design</a>, <a href="/RAG-service/design/lld/">low-level design</a> and <a href="https://github.com/su394611-del/RAG-service/wiki" target="_blank" rel="noopener noreferrer">project wiki</a>.</p>
 <div class="dia-tabs" role="tablist" aria-label="Diagrams" hidden><button type="button" role="tab" id="dia-tab-1" aria-controls="dia-panel-1">System</button><button type="button" role="tab" id="dia-tab-2" aria-controls="dia-panel-2">Classes</button><button type="button" role="tab" id="dia-tab-3" aria-controls="dia-panel-3">Query sequence</button></div>
 <div class="dia-panel" id="dia-panel-1" role="tabpanel" aria-labelledby="dia-tab-1">
 <p class="dia-cap">How a query passes the API checks, guards, cache and tenant-filtered search before excerpts are returned.</p>
@@ -128,7 +128,7 @@ classDiagram
     +str session_id
     +int top_k
     +int max_tokens
-    +__post_init__()
+    +\_\_post_init\_\_()
   }
   class RAGResponse {
     +str query
